@@ -25,6 +25,8 @@ jobs:
           java-version: '21'
       - name: Install dependencies
         run: npm install
+      - name: Prepare web assets
+        run: npm run web:prepare
       - name: Prepare app icon assets
         run: npm run assets:prepare
       - name: Generate Android project
