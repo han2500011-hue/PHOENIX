@@ -7,7 +7,8 @@
     "assets:prepare": "node scripts/prepare-assets.cjs",
     "android:sync": "cap sync android",
     "android:open": "cap open android",
-    "android:build": "npm run assets:prepare && cap sync android && cd android && ./gradlew assembleDebug"
+    "android:build": "npm run web:prepare && npm run assets:prepare && cap sync android && cd android && ./gradlew assembleDebug",
+    "web:prepare": "node scripts/prepare-web.cjs"
   },
   "dependencies": {
     "@capacitor/android": "^7.4.3",
