@@ -9,6 +9,7 @@ on:
       - 'manifest.webmanifest'
       - 'package.json'
       - 'capacitor.config.json'
+      - 'scripts/**'
       - '.github/workflows/android-apk.yml'
 jobs:
   build:
@@ -18,15 +19,18 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: npm
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '21'
       - name: Install dependencies
         run: npm install
+      - name: Prepare app icon assets
+        run: npm run assets:prepare
       - name: Generate Android project
         run: npx cap add android
+      - name: Generate native launcher icons
+        run: npx capacitor-assets generate --android
       - name: Sync web app
         run: npx cap sync android
       - name: Build debug APK
