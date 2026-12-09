@@ -32,4 +32,5 @@ function setAccent(){let c=document.getElementById('accent').value;document.docu
 function backup(){let blob=new Blob([JSON.stringify({materials,tasks,profile,exportedAt:new Date().toISOString()},null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='phoenix-backup.json';a.click();URL.revokeObjectURL(a.href)}
 let ac=localStorage.getItem('px.accent');if(ac)document.documentElement.style.setProperty('--accent',ac);document.getElementById('profileLabel').textContent=profile;document.getElementById('profileName').value=profile;render();
 if('serviceWorker'in navigator&&location.protocol.startsWith('http'))addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
-</script></body></html>
+</script><script src="./phoenix-app.js"></script>
+</body></html>
