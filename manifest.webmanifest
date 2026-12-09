@@ -1,19 +1,16 @@
 {
-  "name": "PHOENIX Learning OS",
+  "name": "PHOENIX — Offline Learning",
   "short_name": "PHOENIX",
-  "description": "Демонстрационная образовательная среда PHOENIX",
+  "description": "Офлайн-приложение для учебных материалов, практики и прогресса.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
+  "orientation": "portrait-primary",
   "background_color": "#101115",
   "theme_color": "#111216",
   "lang": "ru",
   "icons": [
-    {
-      "src": "assets/phoenix.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
-    }
+    { "src": "assets/phoenix.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "assets/phoenix.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
   ]
 }
