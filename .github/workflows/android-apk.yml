@@ -9,6 +9,7 @@ on:
       - 'phoenix-app.js'
       - 'assets/**'
       - 'manifest.webmanifest'
+      - 'sw.js'
       - 'package.json'
       - 'capacitor.config.json'
       - 'scripts/**'
