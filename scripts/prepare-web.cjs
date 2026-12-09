@@ -3,7 +3,7 @@ const path = require('node:path');
 
 const root = process.cwd();
 const webDir = path.join(root, 'www');
-const requiredFiles = ['index.html', 'manifest.webmanifest', 'phoenix-app.js'];
+const requiredFiles = ['index.html', 'manifest.webmanifest', 'phoenix-app.js', 'sw.js'];
 const requiredDirs = ['assets'];
 
 for (const file of requiredFiles) {
