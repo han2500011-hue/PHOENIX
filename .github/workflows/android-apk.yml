@@ -1,4 +1,5 @@
 name: Build PHOENIX Android APK
+# Build from the latest committed web bundle preparation script.
 on:
   workflow_dispatch:
   push:
