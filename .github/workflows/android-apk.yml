@@ -6,6 +6,7 @@ on:
     branches: [phoenix-app-foundation]
     paths:
       - 'index.html'
+      - 'phoenix-app.js'
       - 'assets/**'
       - 'manifest.webmanifest'
       - 'package.json'
