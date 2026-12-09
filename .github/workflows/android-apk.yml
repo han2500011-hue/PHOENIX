@@ -27,6 +27,8 @@ jobs:
           java-version: '21'
       - name: Install dependencies
         run: npm install
+      - name: Check offline app JavaScript
+        run: node --check phoenix-app.js
       - name: Prepare web assets
         run: npm run web:prepare
       - name: Prepare app icon assets
