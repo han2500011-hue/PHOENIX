@@ -1,6 +1,8 @@
 {
   "appId": "com.phoenix.learning",
   "appName": "PHOENIX",
-  "webDir": ".",
-  "server": { "androidScheme": "https" }
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
 }
