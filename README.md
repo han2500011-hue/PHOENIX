@@ -1,20 +1,15 @@
-# PHOENIX — Demo
+# PHOENIX
 
-Адаптивная демонстрационная сборка образовательной среды PHOENIX.
+Offline-first educational application. The project is being upgraded from its original browser demo into an installable Android application.
 
-## Запуск
-Открой опубликованную GitHub Pages ссылку или запусти `index.html` через локальный веб-сервер. На телефоне сайт можно добавить на главный экран через меню браузера.
+## Current development branch
+`phoenix-app-foundation`
 
-## Что можно проверить
-- адаптивный интерфейс для компьютера и телефона;
-- разделы Главная, Mentor, Библиотека, Lab, Прогресс и Admin Panel;
-- добавление и удаление учебных материалов;
-- создание и отметка выполненных заданий;
-- локальный профиль и настройка акцентного цвета;
-- экспорт локальных данных в JSON;
-- PWA manifest и service worker для кэширования оболочки.
+## Android build
+The repository includes a Capacitor configuration and a GitHub Actions workflow that can produce a debug APK. After pushing the branch, open **Actions → Build PHOENIX Android APK**, wait for the workflow to finish, then download the `PHOENIX-Android-debug` artifact.
 
-## Ограничения демо
-Это клиентская single-user демонстрация. Материалы, задания и профиль сохраняются в localStorage текущего браузера. Нет серверной базы, регистрации, настоящих ролей, синхронизации между устройствами или подключённого ИИ. Экран Admin Panel демонстрирует интерфейс, но не обеспечивает серверную авторизацию. Не размещайте конфиденциальные данные.
+## Important status
+The APK pipeline is a build foundation, not a finished release. The current learning screens still need the complete course/material workflow, file import, topic-based exercises, answer checking, durable local database/storage, backup/restore, and device testing. A debug APK is for testing; a signed release APK is required for a polished distribution.
 
-Полноценная версия PHOENIX будет разрабатываться отдельно; эта сборка предназначена для предварительного просмотра и проверки интерфейса.
+## Offline behavior
+The service worker caches the application shell for browser/PWA use. Native Android packaging is prepared with Capacitor. Offline course data and imported files must be implemented in app-managed local storage before claiming full offline readiness.
